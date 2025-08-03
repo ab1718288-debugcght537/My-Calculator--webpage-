@@ -1,0 +1,15 @@
+    /* Basic styling for calculator layout and buttons */
+    .calculator {
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:poppins;
+    }
+    .display {
+      width:100%;
+      height:100vh;
+      display:flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
